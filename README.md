@@ -2,7 +2,7 @@
 
 A barbershop website concept designed to give a local business a clear, distinctive online presence. It brings together the shop’s services, pricing, work, story, and contact details in one considered experience.
 
-[![View Live Website](https://img.shields.io/badge/VIEW%20LIVE%20WEBSITE-181818?style=for-the-badge&logo=googlechrome&logoColor=white)](https://abolghorbani.github.io/barbershop2/)
+[![View Live Website](https://img.shields.io/badge/VIEW%20LIVE%20WEBSITE-181818?style=for-the-badge&logo=googlechrome&logoColor=white)](https://ghorbani01.github.io/barbershop2/)
 
 ---
 
